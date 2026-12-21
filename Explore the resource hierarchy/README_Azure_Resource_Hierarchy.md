@@ -283,7 +283,7 @@ flowchart TD
 
 **Screenshot 6 — Hierarchy View or Final Observation**
 
-![Screenshot placeholder](screenshots/06-resource-hierarchy.png)
+![Screenshot placeholder]()
 
 <sub>Replace this placeholder with a portal screenshot or your own labelled hierarchy diagram.</sub>
 
